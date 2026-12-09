@@ -1,0 +1,13 @@
+{
+  "raw_rows": 250000,
+  "cleaned_rows": 250000,
+  "duplicates_removed": 0,
+  "app_sample_rows": 15000,
+  "total_columns": 32,
+  "states_count": 20,
+  "cities_count": 42,
+  "good_investment_pct": 68.99,
+  "avg_price_lakhs": 254.59,
+  "avg_future_price_5y": 422.71,
+  "avg_price_per_sqft": 13058.28
+}
